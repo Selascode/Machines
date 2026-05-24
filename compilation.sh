@@ -1,0 +1,1 @@
+javac -cp classes/ -sourcepath src/ -d classes/ src/fr/insarouen/asi/progav/usine/*java

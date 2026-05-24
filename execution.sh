@@ -1,0 +1,1 @@
+java -cp classes/ src/fr/insarouen/asi/progav/examen/Main.java
